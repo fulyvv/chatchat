@@ -1,0 +1,117 @@
+# Qt 项目专用 .gitignore 文件
+
+# Qt Creator 生成的用户特定文件
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# 编译生成的文件
+Makefile
+*.o
+*.obj
+*.d
+*.a
+*.la
+*.lib
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Qt 元对象编译器生成的文件
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# Qt 资源系统文件
+*.qrc.d
+
+# Qt Quick 编译缓存
+*.qmlc
+*.jaml
+
+# 可执行文件
+*.exe
+*.app/
+*.dmg
+*.deb
+*.rpm
+
+# 构建目录
+build-*/
+*.build/
+Debug/
+Release/
+release/
+debug/
+
+# Qt Creator 生成的特定文件
+*.pro.user
+*.pro.user.*
+*.includes
+*.config
+*.files
+*.creator
+*.creator.*
+
+# 项目特定文件
+*.tmp
+*.bak
+*~
+
+# 日志文件
+*.log
+
+# 平台特定文件
+# Windows
+Thumbs.db
+[Dd]esktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+.fuse_hidden*
+.directory
+*~
+
+# 依赖目录
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 其他 IDE 文件
+*.cbp
+*.workspace
+
+# 临时文件
+*.autosave
+
+# 编译产物目录
+obj/
+bin/
+lib/
+
+# QMake 生成的文件
+*.make
+Makefile.*
+*.qm
+
+# 翻译文件
+*.ts
+
+# 3rd party 库
+3rdparty/
+
+# 测试相关
+test-results/
+
+# 文档生成
+html/
+latex/

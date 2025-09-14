@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/miao.png</file>
+        <file>res/cat.png</file>
+        <file>style/stylesheet.qss</file>
+    </qresource>
+</RCC>
